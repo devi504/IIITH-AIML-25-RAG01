@@ -1,2 +1,2 @@
-# IIITH-AIML-25-RAG01
-IIITH capstone project
+# RAG based LLM evaluation system
+RAG based LLM evaluation system
